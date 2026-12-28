@@ -26,6 +26,35 @@ nav.querySelectorAll("a").forEach(link => {
 
 
 // ===============================
+// CLEAN SINGLE-PAGE NAVIGATION
+// ===============================
+
+// Scroll to sections without adding a hash to the browser URL.
+// This keeps the visitor on the Vercel domain and preserves the
+// existing section IDs, layout, and navigation styling.
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener("click", event => {
+
+        const targetId = link.getAttribute("href").slice(1);
+        const target = document.getElementById(targetId);
+
+        if (!target) return;
+
+        event.preventDefault();
+
+        target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    });
+
+});
+
+
+// ===============================
 // SCROLL REVEAL ANIMATION
 // ===============================
 

@@ -1037,3 +1037,104 @@ footer {
         max-width: 330px;
     }
 }
+
+
+
+/* ================= ABOUT ME LAYOUT ================= */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    align-items: stretch;
+}
+
+.about-journey {
+    padding: 22px;
+}
+
+.about-journey h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.about-journey p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.about-journey p + p {
+    margin-top: 13px;
+}
+
+.about-focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.about-focus-card {
+    padding: 17px;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.about-focus-card > b {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--primary);
+    font-size: 16px;
+}
+
+.about-focus-card h3 {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.about-focus-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.about-roles {
+    margin-top: 18px;
+    padding-top: 17px;
+    border-top: 1px solid var(--line);
+}
+
+.about-roles .eyebrow {
+    margin-bottom: 10px;
+}
+
+.about-roles ul {
+    display: grid;
+    gap: 9px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.about-roles li {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+@media (max-width: 980px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+    .about-focus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-journey {
+        padding: 19px;
+    }
+}
